@@ -9,7 +9,7 @@ I am a developer driven by curiosity and the challenge of solving complex proble
 
 | Category | Tools & Technologies |
 | :--- | :--- |
-| **Programming** | `C`, `Python`, `Java` |
+| **Programming** | `C`, `Python`, `Java` ,'Machine Learning'|
 | **Emerging Tech** | `Blockchain`, `AI`, `Cloud Computing` |
 | **Workflow** | `Git`, `GitHub`, `VS Code` |
 
